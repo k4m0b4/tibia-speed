@@ -1,5 +1,3 @@
-# Rodri & Jav's Tibia Speed Calculator
+# Tibia Speed Calculator
 
-https://eljav.github.io/tibia-speed-calculator
-
-Calculador de velocidad para Tibia 11
+Thanks to https://github.com/eljav/tibia-speed-calculator
